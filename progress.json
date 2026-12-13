@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:53:38.206Z",
+  "generated_at": "2026-12-13T10:54:16.691Z",
   "items": {
     "problem:49": {
       "kind": "problem",
@@ -517,9 +517,9 @@
       "url": "https://www.deep-ml.com/problems/87",
       "path": "problems/0087-adam-optimizer",
       "first_solved_at": "2026-12-13T10:53:37.203Z",
-      "last_pushed_at": "2026-12-13T10:53:37.203Z",
+      "last_pushed_at": "2026-12-13T10:54:16.007Z",
       "language": "python",
-      "lines": 34
+      "lines": 25
     }
   }
 }
