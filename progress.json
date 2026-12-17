@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:24:41.150Z",
+  "generated_at": "2026-12-17T17:28:25.645Z",
   "items": {
     "problem:49": {
       "kind": "problem",
@@ -543,9 +543,9 @@
       "url": "https://www.deep-ml.com/problems/107",
       "path": "problems/0107-implement-masked-self-attention",
       "first_solved_at": "2026-12-17T17:24:40.403Z",
-      "last_pushed_at": "2026-12-17T17:24:40.403Z",
+      "last_pushed_at": "2026-12-17T17:28:24.786Z",
       "language": "python",
-      "lines": 26
+      "lines": 19
     }
   }
 }
